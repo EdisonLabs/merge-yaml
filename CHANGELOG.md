@@ -2,6 +2,9 @@
 
 ## Releases
 
+### 4.0.0, 2026-12-23
+- [EDN-12915] Requires `symfony/finder` and `symfony/yaml` `^7.4` (Symfony 7, for Drupal 11).
+
 ### 3.0.0-beta1, 2023-03-31
 - [EDN-6845] Upgraded symfony/finder to ^6.
 - [EDN-6845] Upgraded symfony/yaml to ^6.
